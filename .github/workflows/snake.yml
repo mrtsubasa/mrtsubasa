@@ -17,6 +17,12 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
+      # runs before snk: its container creates dist/ as root, which the runner user can't write into
+      - name: Generate live cards (HUD, projects, activity, achievements, daily quest, WakaTime)
+        run: python3 .github/scripts/live.py dist
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
       - name: Generate snake SVGs
         uses: Platane/snk@v3
         with:
@@ -24,11 +30,6 @@ jobs:
           outputs: |
             dist/github-contribution-grid-snake-dark.svg?palette=github-dark&color_snake=E85D9F&color_dots=161B22,2C2C59,33409D,708DC2,9BD9EF
             dist/github-contribution-grid-snake.svg?color_snake=E85D9F&color_dots=EEF8F7,CAEDF2,9BD9EF,708DC2,33409D
-
-      - name: Generate live cards (HUD, projects, activity, achievements, daily quest)
-        run: python3 .github/scripts/live.py dist
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
       - name: Push to output branch
         uses: crazy-max/ghaction-github-pages@v4
