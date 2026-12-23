@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="240" viewBox="0 0 440 240" fill="none">
+<style>
+text { font-family: 'JetBrains Mono','Fira Code',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace; }
+
+.pt { animation: rise linear infinite; }
+@keyframes rise { 0% { transform: translateY(0); opacity: 0; } 15% { opacity: .9; } 100% { transform: translateY(-120px); opacity: 0; } }
+
+.spin { animation: spin 6s linear infinite; transform-box: fill-box; transform-origin: center; }
+@keyframes spin { from { transform: rotate(45deg); } to { transform: rotate(405deg); } }
+.load { animation: load 2.4s ease-in-out infinite; }
+@keyframes load { 0% { transform: translateX(0); } 50% { transform: translateX(302px); } 100% { transform: translateX(0); } }
+
+</style>
+
+<defs>
+  <pattern id="dots" width="16" height="16" patternUnits="userSpaceOnUse"><circle cx="8.0" cy="8.0" r="1" fill="#D6DAEC"/></pattern>
+  <clipPath id="c"><rect x="1" y="1" width="438" height="238" rx="10"/></clipPath>
+  <linearGradient id="glow" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#D23F84" stop-opacity=".22"/><stop offset=".6" stop-color="#F6F7FC" stop-opacity="0"/></linearGradient>
+</defs>
+<rect x="1" y="1" width="438" height="238" rx="10" fill="#F6F7FC" stroke="#D6DAEC" stroke-width="2"/>
+<g clip-path="url(#c)">
+  <rect width="440" height="240" fill="url(#dots)"/>
+  <rect width="440" height="240" fill="url(#glow)"/>
+  <rect x="395" y="33" width="2" height="2" fill="#A595D6" class="pt" style="animation-duration:11.1s;animation-delay:-8.5s"/>
+<rect x="415" y="12" width="4" height="4" fill="#AAB6E6" class="pt" style="animation-duration:11.8s;animation-delay:-3.2s"/>
+<rect x="136" y="190" width="3" height="3" fill="#5B6A96" class="pt" style="animation-duration:8.1s;animation-delay:-6.6s"/>
+<rect x="343" y="177" width="4" height="4" fill="#AAB6E6" class="pt" style="animation-duration:10.0s;animation-delay:-6.9s"/>
+<rect x="106" y="19" width="3" height="3" fill="#AAB6E6" class="pt" style="animation-duration:5.9s;animation-delay:-3.6s"/>
+<rect x="11" y="220" width="4" height="4" fill="#AAB6E6" class="pt" style="animation-duration:8.2s;animation-delay:-2.5s"/>
+<rect x="432" y="128" width="4" height="4" fill="#AAB6E6" class="pt" style="animation-duration:6.5s;animation-delay:-2.0s"/>
+<rect x="17" y="155" width="3" height="3" fill="#A595D6" class="pt" style="animation-duration:6.4s;animation-delay:-0.8s"/>
+<rect x="194" y="70" width="3" height="3" fill="#AAB6E6" class="pt" style="animation-duration:10.8s;animation-delay:-0.2s"/>
+<rect x="25" y="112" width="4" height="4" fill="#5B6A96" class="pt" style="animation-duration:12.5s;animation-delay:-1.9s"/>
+<rect x="196" y="44" width="2" height="2" fill="#AAB6E6" class="pt" style="animation-duration:8.4s;animation-delay:-7.1s"/>
+<rect x="237" y="26" width="3" height="3" fill="#A595D6" class="pt" style="animation-duration:11.5s;animation-delay:-6.6s"/>
+<rect x="389" y="147" width="3" height="3" fill="#A595D6" class="pt" style="animation-duration:9.4s;animation-delay:-4.3s"/>
+<rect x="403" y="213" width="3" height="3" fill="#5B6A96" class="pt" style="animation-duration:12.6s;animation-delay:-1.1s"/>
+  <text x="420" y="234" font-size="150" font-weight="800" fill="#D23F84" opacity=".07" text-anchor="end">◆</text>
+</g>
+<g transform="translate(46 52)">
+  <rect class="spin" x="-18" y="-18" width="36" height="36" stroke="#D23F84" stroke-width="2" transform="rotate(45)"/>
+  <rect x="-8" y="-8" width="16" height="16" fill="#D23F84" transform="rotate(45)"/>
+</g>
+<text x="84" y="48" font-size="24" font-weight="800" fill="#1B1942" letter-spacing="2">CLARITY</text>
+<text x="84" y="68" font-size="11" fill="#5B6A96" letter-spacing="3">// FACTION FILE · CLARITY.SYS</text>
+<rect x="24" y="88" width="100" height="22" rx="3" fill="#D23F84"/>
+<text x="34" y="103" font-size="12" font-weight="700" fill="#F6F7FC">MAIN QUEST</text>
+<rect x="132" y="88" width="108" height="22" rx="3" stroke="#D23F84" stroke-width="1.5"/>
+<text x="142" y="103" font-size="12" font-weight="700" fill="#D23F84">IN PROGRESS</text>
+<text x="24" y="136" font-size="13" fill="#1B1942">My current focus — a project and community</text><text x="24" y="155" font-size="13" fill="#1B1942">I'm building from the ground up.</text><text x="24" y="174" font-size="13" fill="#5B6A96">Join the Discord to follow development</text><text x="24" y="193" font-size="13" fill="#5B6A96">and get early access.</text>
+<rect x="24" y="214" width="392" height="4" rx="2" fill="#D6DAEC"/>
+<rect class="load" x="24" y="214" width="90" height="4" rx="2" fill="#D23F84"/>
+<path d="M24 8H8V24" stroke="#5B6A96" stroke-width="2"/>
+<path d="M415 8H431V24" stroke="#5B6A96" stroke-width="2"/>
+<path d="M24 231H8V215" stroke="#5B6A96" stroke-width="2"/>
+<path d="M415 231H431V215" stroke="#5B6A96" stroke-width="2"/>
+
+</svg>

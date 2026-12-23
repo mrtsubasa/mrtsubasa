@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="150" viewBox="0 0 900 150" fill="none">
+<style>
+text { font-family: 'JetBrains Mono','Fira Code',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace; }
+
+.type { transform-box: fill-box; transform-origin: left; animation: type 2.2s both; }
+@keyframes type { from { transform: scaleX(0); } to { transform: scaleX(1); } }
+.reply { animation: fade .5s ease-out 2.8s both; }
+@keyframes fade { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+.led { animation: pulse 1.2s ease-in-out infinite; }
+@keyframes pulse { 50% { opacity: .15; } }
+.cur { animation: blink 1s steps(1) infinite; }
+@keyframes blink { 50% { opacity: 0; } }
+
+</style>
+
+<defs><pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="10.0" cy="10.0" r="1" fill="#2C2C59"/></pattern><clipPath id="t1"><rect class="type" x="40" y="66" width="760" height="26" style="animation-delay:.4s;animation-timing-function:steps(76)"/></clipPath></defs>
+<rect x="1" y="1" width="898" height="148" rx="10" fill="#0B0A1E" stroke="#2C2C59" stroke-width="2"/>
+<rect x="1" y="1" width="898" height="148" rx="10" fill="url(#dots)"/>
+<path d="M28 12H12V28" stroke="#708DC2" stroke-width="2"/>
+<path d="M871 12H887V28" stroke="#708DC2" stroke-width="2"/>
+<path d="M28 137H12V121" stroke="#708DC2" stroke-width="2"/>
+<path d="M871 137H887V121" stroke="#708DC2" stroke-width="2"/>
+<text x="40" y="46" font-size="13" fill="#708DC2">&gt; ping mrtsubasa --any-channel</text>
+<circle class="led" cx="750" cy="41" r="5" fill="#50DCF0"/>
+<text x="762" y="46" font-size="12" font-weight="700" fill="#50DCF0" letter-spacing="2">REACHABLE</text>
+<text clip-path="url(#t1)" x="40" y="84" font-size="16" fill="#EEF8F7">Got a project, a bug worth hunting, or an idea worth building? Ping me.</text>
+<g class="reply">
+  <text x="40" y="120" font-size="13" fill="#708DC2">fastest reply on</text>
+  <rect x="190" y="103" width="78" height="24" rx="4" fill="#E85D9F"/>
+  <text x="229" y="120" font-size="13" font-weight="800" fill="#0B0A1E" text-anchor="middle">VYBE</text>
+  <text x="280" y="120" font-size="13" fill="#708DC2">&amp;</text>
+  <rect x="300" y="103" width="100" height="24" rx="4" fill="#9BD9EF"/>
+  <text x="350" y="120" font-size="13" font-weight="800" fill="#0B0A1E" text-anchor="middle">DISCORD</text>
+  <text x="414" y="120" font-size="13" fill="#708DC2">— latency: <tspan fill="#50DCF0">low</tspan> <tspan class="cur" fill="#9BD9EF">█</tspan></text>
+</g>
+
+</svg>

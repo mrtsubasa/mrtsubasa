@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="278" viewBox="0 0 900 278" fill="none">
+<style>
+text { font-family: 'JetBrains Mono','Fira Code',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace; }
+
+.pt { animation: rise linear infinite; }
+@keyframes rise { 0% { transform: translateY(0); opacity: 0; } 15% { opacity: .9; } 100% { transform: translateY(-120px); opacity: 0; } }
+
+.load { transform-box: fill-box; transform-origin: left; animation: load 1.2s ease-out both; }
+@keyframes load { from { transform: scaleX(0); } to { transform: scaleX(1); } }
+.ok { animation: ok .4s ease-out both; }
+@keyframes ok { from { opacity: 0; } to { opacity: 1; } }
+
+</style>
+
+<defs><pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="10.0" cy="10.0" r="1" fill="#D6DAEC"/></pattern></defs>
+<rect width="900" height="278" rx="10" fill="#F6F7FC"/>
+<rect width="900" height="278" rx="10" fill="url(#dots)"/>
+<rect x="609" y="273" width="3" height="3" fill="#AAB6E6" class="pt" style="animation-duration:8.2s;animation-delay:-3.5s"/>
+<rect x="759" y="87" width="2" height="2" fill="#5B6A96" class="pt" style="animation-duration:12.6s;animation-delay:-4.8s"/>
+<rect x="619" y="110" width="2" height="2" fill="#A595D6" class="pt" style="animation-duration:10.5s;animation-delay:-7.6s"/>
+<rect x="114" y="9" width="3" height="3" fill="#AAB6E6" class="pt" style="animation-duration:9.4s;animation-delay:-0.6s"/>
+<rect x="433" y="51" width="3" height="3" fill="#5B6A96" class="pt" style="animation-duration:11.9s;animation-delay:-3.0s"/>
+<rect x="540" y="143" width="4" height="4" fill="#A595D6" class="pt" style="animation-duration:10.7s;animation-delay:-2.8s"/>
+<rect x="691" y="135" width="2" height="2" fill="#5B6A96" class="pt" style="animation-duration:10.2s;animation-delay:-4.4s"/>
+<rect x="747" y="6" width="4" height="4" fill="#5B6A96" class="pt" style="animation-duration:8.3s;animation-delay:-6.8s"/>
+<rect x="385" y="1" width="2" height="2" fill="#A595D6" class="pt" style="animation-duration:11.3s;animation-delay:-1.5s"/>
+<rect x="534" y="197" width="4" height="4" fill="#A595D6" class="pt" style="animation-duration:10.0s;animation-delay:-7.9s"/>
+<rect x="167" y="6" width="4" height="4" fill="#AAB6E6" class="pt" style="animation-duration:7.0s;animation-delay:-1.2s"/>
+<rect x="262" y="207" width="2" height="2" fill="#5B6A96" class="pt" style="animation-duration:10.3s;animation-delay:-3.6s"/>
+<rect x="165" y="168" width="3" height="3" fill="#A595D6" class="pt" style="animation-duration:6.1s;animation-delay:-4.3s"/>
+<rect x="441" y="151" width="2" height="2" fill="#AAB6E6" class="pt" style="animation-duration:6.2s;animation-delay:-4.0s"/>
+<rect x="293" y="125" width="3" height="3" fill="#A595D6" class="pt" style="animation-duration:12.0s;animation-delay:-0.9s"/>
+<rect x="32" y="104" width="2" height="2" fill="#A595D6" class="pt" style="animation-duration:12.0s;animation-delay:-1.2s"/>
+<rect x="58" y="274" width="3" height="3" fill="#AAB6E6" class="pt" style="animation-duration:9.4s;animation-delay:-2.3s"/>
+<rect x="138" y="147" width="3" height="3" fill="#A595D6" class="pt" style="animation-duration:8.3s;animation-delay:-7.5s"/>
+<rect x="72" y="38" width="3" height="3" fill="#AAB6E6" class="pt" style="animation-duration:9.5s;animation-delay:-3.6s"/>
+<rect x="83" y="189" width="3" height="3" fill="#A595D6" class="pt" style="animation-duration:11.5s;animation-delay:-6.9s"/>
+
+<g>
+  <rect x="18" y="18" width="276" height="242" rx="10" fill="#FFFFFF" stroke="#D6DAEC" stroke-width="2"/>
+  <rect x="18" y="18" width="276" height="4" rx="2" fill="#D6DAEC"/>
+  <rect class="load" x="18" y="18" width="276" height="4" rx="2" fill="#1590B3" style="animation-delay:0.5s"/>
+  <rect x="36" y="40" width="44" height="20" rx="3" fill="#D23F84"/>
+  <text x="44" y="54" font-size="11" font-weight="800" fill="#F6F7FC">MOD</text>
+  <text x="90" y="54" font-size="11" fill="#5B6A96">01.sys</text>
+  <g class="ok" style="animation-delay:1.7s"><text x="276" y="54" font-size="11" font-weight="700" fill="#1590B3" text-anchor="end">LOADED ✓</text></g>
+  <text x="274" y="136" font-size="64" fill="#1F78A3" opacity=".08" text-anchor="end">◧</text>
+  <text x="36" y="92" font-size="17" font-weight="800" fill="#1B1942">WEB PLATFORMS</text>
+  <text x="36" y="118" font-size="12" fill="#5B6A96">Modern front-ends, typed</text><text x="36" y="136" font-size="12" fill="#5B6A96">end-to-end. Performance,</text><text x="36" y="154" font-size="12" fill="#5B6A96">accessibility and clean</text><text x="36" y="172" font-size="12" fill="#5B6A96">component architecture.</text>
+  <rect x="36" y="198" width="52" height="20" rx="3" fill="#F6F7FC" stroke="#AAB6E6"/><text x="44" y="212" font-size="11" fill="#1F78A3">React</text><rect x="94.0" y="198" width="66" height="20" rx="3" fill="#F6F7FC" stroke="#AAB6E6"/><text x="102.0" y="212" font-size="11" fill="#1F78A3">Next.js</text><rect x="166.4" y="198" width="88" height="20" rx="3" fill="#F6F7FC" stroke="#AAB6E6"/><text x="174.4" y="212" font-size="11" fill="#1F78A3">TypeScript</text><rect x="36" y="224" width="74" height="20" rx="3" fill="#F6F7FC" stroke="#AAB6E6"/><text x="44" y="238" font-size="11" fill="#1F78A3">Tailwind</text>
+</g>
+<g>
+  <rect x="312" y="18" width="276" height="242" rx="10" fill="#FFFFFF" stroke="#D6DAEC" stroke-width="2"/>
+  <rect x="312" y="18" width="276" height="4" rx="2" fill="#D6DAEC"/>
+  <rect class="load" x="312" y="18" width="276" height="4" rx="2" fill="#1590B3" style="animation-delay:1.1s"/>
+  <rect x="330" y="40" width="44" height="20" rx="3" fill="#D23F84"/>
+  <text x="338" y="54" font-size="11" font-weight="800" fill="#F6F7FC">MOD</text>
+  <text x="384" y="54" font-size="11" fill="#5B6A96">02.sys</text>
+  <g class="ok" style="animation-delay:2.3s"><text x="570" y="54" font-size="11" font-weight="700" fill="#1590B3" text-anchor="end">LOADED ✓</text></g>
+  <text x="568" y="136" font-size="64" fill="#1F78A3" opacity=".08" text-anchor="end">⚙</text>
+  <text x="330" y="92" font-size="17" font-weight="800" fill="#1B1942">BACKEND &amp; APIs</text>
+  <text x="330" y="118" font-size="12" fill="#5B6A96">REST services and real-time</text><text x="330" y="136" font-size="12" fill="#5B6A96">systems, data modelled</text><text x="330" y="154" font-size="12" fill="#5B6A96">through Prisma.</text>
+  <rect x="330" y="198" width="66" height="20" rx="3" fill="#F6F7FC" stroke="#AAB6E6"/><text x="338" y="212" font-size="11" fill="#1F78A3">Node.js</text><rect x="402.4" y="198" width="30" height="20" rx="3" fill="#F6F7FC" stroke="#AAB6E6"/><text x="410.4" y="212" font-size="11" fill="#1F78A3">Go</text><rect x="438.79999999999995" y="198" width="66" height="20" rx="3" fill="#F6F7FC" stroke="#AAB6E6"/><text x="446.79999999999995" y="212" font-size="11" fill="#1F78A3">Laravel</text><rect x="330" y="224" width="66" height="20" rx="3" fill="#F6F7FC" stroke="#AAB6E6"/><text x="338" y="238" font-size="11" fill="#1F78A3">Symfony</text><rect x="402.4" y="224" width="88" height="20" rx="3" fill="#F6F7FC" stroke="#AAB6E6"/><text x="410.4" y="238" font-size="11" fill="#1F78A3">PostgreSQL</text><rect x="496.4" y="224" width="66" height="20" rx="3" fill="#F6F7FC" stroke="#AAB6E6"/><text x="504.4" y="238" font-size="11" fill="#1F78A3">MongoDB</text>
+</g>
+<g>
+  <rect x="606" y="18" width="276" height="242" rx="10" fill="#FFFFFF" stroke="#D6DAEC" stroke-width="2"/>
+  <rect x="606" y="18" width="276" height="4" rx="2" fill="#D6DAEC"/>
+  <rect class="load" x="606" y="18" width="276" height="4" rx="2" fill="#1590B3" style="animation-delay:1.7s"/>
+  <rect x="624" y="40" width="44" height="20" rx="3" fill="#D23F84"/>
+  <text x="632" y="54" font-size="11" font-weight="800" fill="#F6F7FC">MOD</text>
+  <text x="678" y="54" font-size="11" fill="#5B6A96">03.sys</text>
+  <g class="ok" style="animation-delay:2.9s"><text x="864" y="54" font-size="11" font-weight="700" fill="#1590B3" text-anchor="end">LOADED ✓</text></g>
+  <text x="862" y="136" font-size="64" fill="#1F78A3" opacity=".08" text-anchor="end">⛭</text>
+  <text x="624" y="92" font-size="17" font-weight="800" fill="#1B1942">TOOLING &amp; INFRA</text>
+  <text x="624" y="118" font-size="12" fill="#5B6A96">Containerised deployments,</text><text x="624" y="136" font-size="12" fill="#5B6A96">CI pipelines and fast</text><text x="624" y="154" font-size="12" fill="#5B6A96">runtimes. Automation wherever</text><text x="624" y="172" font-size="12" fill="#5B6A96">it saves time.</text>
+  <rect x="624" y="198" width="59" height="20" rx="3" fill="#F6F7FC" stroke="#AAB6E6"/><text x="632" y="212" font-size="11" fill="#1F78A3">Docker</text><rect x="689.2" y="198" width="117" height="20" rx="3" fill="#F6F7FC" stroke="#AAB6E6"/><text x="697.2" y="212" font-size="11" fill="#1F78A3">GitHub Actions</text><rect x="812.0" y="198" width="38" height="20" rx="3" fill="#F6F7FC" stroke="#AAB6E6"/><text x="820.0" y="212" font-size="11" fill="#1F78A3">Bun</text><rect x="624" y="224" width="45" height="20" rx="3" fill="#F6F7FC" stroke="#AAB6E6"/><text x="632" y="238" font-size="11" fill="#1F78A3">Deno</text>
+</g>
+
+</svg>

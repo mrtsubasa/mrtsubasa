@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="220" height="52" viewBox="0 0 220 52" fill="none">
+<style>
+text { font-family: 'JetBrains Mono','Fira Code',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace; }
+
+.up { animation: up 1.4s ease-in-out infinite; }
+@keyframes up { 50% { transform: translateY(-4px); } }
+
+</style>
+
+<rect x="2" y="2" width="216" height="48" rx="8" fill="#110F2E" stroke="#2C2C59" stroke-width="2"/>
+<text x="22" y="32" font-size="15" font-weight="700" fill="#EEF8F7">&gt; cd ~</text>
+<text x="96" y="32" font-size="12" fill="#708DC2">back to top</text>
+<text class="up" x="188" y="33" font-size="18" fill="#E85D9F">↑</text>
+
+</svg>
