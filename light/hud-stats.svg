@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="94" viewBox="0 0 900 94" fill="none">
+<style>
+text { font-family: 'JetBrains Mono','Fira Code',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace; }
+
+.cur { animation: blink 1s steps(1) infinite; }
+@keyframes blink { 50% { opacity: 0; } }
+.led { animation: pulse 1.4s ease-in-out infinite; }
+@keyframes pulse { 50% { opacity: .15; } }
+
+.status { animation: flick 3s steps(1) infinite; }
+@keyframes flick { 0%, 100% { fill: #D23F84; } 50% { fill: #1B1942; } 52% { fill: #D23F84; } 54% { fill: #1B1942; } }
+.sheen { animation: sweep 5s ease-in-out infinite; }
+@keyframes sweep { 0% { transform: translateX(0); } 60%, 100% { transform: translateX(1200px); } }
+
+</style>
+
+<defs>
+  <clipPath id="c"><rect x="1" y="1" width="898" height="74" rx="8"/></clipPath>
+  <linearGradient id="sh" x1="0" x2="1"><stop offset="0" stop-color="#1F78A3" stop-opacity="0"/><stop offset=".5" stop-color="#1F78A3" stop-opacity=".12"/><stop offset="1" stop-color="#1F78A3" stop-opacity="0"/></linearGradient>
+</defs>
+<rect x="1" y="1" width="898" height="74" rx="8" fill="#FFFFFF" stroke="#D6DAEC" stroke-width="2"/>
+<g clip-path="url(#c)"><rect class="sheen" x="-200" width="200" height="76" fill="url(#sh)"/></g>
+<circle class="led" cx="30" cy="29" r="5" fill="#1590B3"/>
+<text x="44" y="33" font-size="10" fill="#5B6A96" letter-spacing="2">STATUS · ONLINE</text>
+<text class="status" x="24" y="57" font-size="17" font-weight="800" fill="#D23F84">OPEN TO COLLABORATION</text>
+<path d="M330 16V60" stroke="#D6DAEC"/><text x="348" y="33" font-size="10" fill="#5B6A96" letter-spacing="2">PROFILE VIEWS</text><text x="348" y="57" font-size="22" font-weight="800" fill="#1B1942">1,818</text><path d="M472 16V60" stroke="#D6DAEC"/><text x="490" y="33" font-size="10" fill="#5B6A96" letter-spacing="2">FOLLOWERS</text><text x="490" y="57" font-size="22" font-weight="800" fill="#1F78A3">73</text><path d="M614 16V60" stroke="#D6DAEC"/><text x="632" y="33" font-size="10" fill="#5B6A96" letter-spacing="2">REPOS</text><text x="632" y="57" font-size="22" font-weight="800" fill="#1B1942">16</text><path d="M756 16V60" stroke="#D6DAEC"/><text x="774" y="33" font-size="10" fill="#5B6A96" letter-spacing="2">STARS</text><text x="774" y="57" font-size="22" font-weight="800" fill="#1F78A3">5</text>
+<text x="896" y="90" font-size="10" fill="#5B6A96" text-anchor="end">// last sync 2026-12-26 05:19 UTC</text>
+
+</svg>

@@ -1,0 +1,128 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="330" viewBox="0 0 900 330" fill="none">
+<style>
+text { font-family: 'JetBrains Mono','Fira Code',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace; }
+
+.pt { animation: rise linear infinite; }
+@keyframes rise { 0% { transform: translateY(0); opacity: 0; } 15% { opacity: .9; } 100% { transform: translateY(-120px); opacity: 0; } }
+
+.unlock { animation: unlock .5s cubic-bezier(.3,1.6,.6,1) both; transform-box: fill-box; transform-origin: center; }
+@keyframes unlock { from { opacity: 0; transform: scale(.8); } to { opacity: 1; transform: none; } }
+.locked { opacity: .55; }
+
+</style>
+
+<defs><pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="10.0" cy="10.0" r="1" fill="#2C2C59"/></pattern><clipPath id="frame"><rect x="1" y="1" width="898" height="328" rx="10"/></clipPath></defs>
+<rect x="1" y="1" width="898" height="328" rx="10" fill="#0B0A1E" stroke="#2C2C59" stroke-width="2"/>
+<g clip-path="url(#frame)"><rect width="900" height="330" fill="url(#dots)"/><rect x="486" y="281" width="2" height="2" fill="#33409D" class="pt" style="animation-duration:9.8s;animation-delay:-7.3s"/>
+<rect x="178" y="232" width="3" height="3" fill="#708DC2" class="pt" style="animation-duration:8.9s;animation-delay:-8.1s"/>
+<rect x="323" y="157" width="2" height="2" fill="#33409D" class="pt" style="animation-duration:6.5s;animation-delay:-1.3s"/>
+<rect x="104" y="189" width="4" height="4" fill="#708DC2" class="pt" style="animation-duration:9.3s;animation-delay:-2.8s"/>
+<rect x="424" y="168" width="2" height="2" fill="#708DC2" class="pt" style="animation-duration:6.7s;animation-delay:-7.6s"/>
+<rect x="152" y="257" width="4" height="4" fill="#665093" class="pt" style="animation-duration:8.7s;animation-delay:-6.6s"/>
+<rect x="249" y="226" width="3" height="3" fill="#33409D" class="pt" style="animation-duration:12.3s;animation-delay:-4.2s"/>
+<rect x="231" y="28" width="3" height="3" fill="#33409D" class="pt" style="animation-duration:5.6s;animation-delay:-5.0s"/>
+<rect x="685" y="115" width="4" height="4" fill="#665093" class="pt" style="animation-duration:8.1s;animation-delay:-2.1s"/>
+<rect x="28" y="294" width="3" height="3" fill="#665093" class="pt" style="animation-duration:8.1s;animation-delay:-2.2s"/>
+<rect x="603" y="106" width="4" height="4" fill="#33409D" class="pt" style="animation-duration:11.9s;animation-delay:-6.9s"/>
+<rect x="38" y="245" width="3" height="3" fill="#708DC2" class="pt" style="animation-duration:8.2s;animation-delay:-6.7s"/>
+<rect x="82" y="204" width="3" height="3" fill="#708DC2" class="pt" style="animation-duration:9.8s;animation-delay:-4.8s"/>
+<rect x="533" y="41" width="2" height="2" fill="#665093" class="pt" style="animation-duration:10.7s;animation-delay:-1.2s"/></g>
+<path d="M28 12H12V28" stroke="#708DC2" stroke-width="2"/>
+<path d="M871 12H887V28" stroke="#708DC2" stroke-width="2"/>
+<path d="M28 317H12V301" stroke="#708DC2" stroke-width="2"/>
+<path d="M871 317H887V301" stroke="#708DC2" stroke-width="2"/>
+
+<text x="36" y="46" font-size="13" fill="#708DC2">&gt; achievements --list</text>
+<text x="864" y="46" font-size="13" font-weight="800" fill="#E85D9F" text-anchor="end">4/8 UNLOCKED</text>
+
+<g class="unlock" style="animation-delay:0.20s">
+  <rect x="36" y="64" width="198" height="118" rx="8" fill="#110F2E" stroke="#E85D9F" stroke-width="2"/>
+  <circle cx="66" cy="98" r="18" fill="#0B0A1E" stroke="#E85D9F" stroke-width="2"/>
+  <text x="66" y="105" font-size="18" fill="#9BD9EF" text-anchor="middle">⚔</text>
+  <text x="94" y="95" font-size="12" font-weight="800" fill="#EEF8F7">FIRST BLOOD</text>
+  <text x="94" y="111" font-size="10" fill="#50DCF0">UNLOCKED</text>
+  <text x="50" y="142" font-size="11" fill="#708DC2">joined GitHub in 2025</text>
+  <rect x="50" y="156" width="170" height="6" rx="3" fill="#0B0A1E"/>
+  <rect x="50" y="156" width="170" height="6" rx="3" fill="#E85D9F"/>
+  <text x="220" y="111" font-size="10" fill="#708DC2" text-anchor="end">1/1</text>
+</g>
+<g class="unlock" style="animation-delay:0.35s">
+  <rect x="248" y="64" width="198" height="118" rx="8" fill="#110F2E" stroke="#E85D9F" stroke-width="2"/>
+  <circle cx="278" cy="98" r="18" fill="#0B0A1E" stroke="#E85D9F" stroke-width="2"/>
+  <text x="278" y="105" font-size="18" fill="#9BD9EF" text-anchor="middle">▣</text>
+  <text x="306" y="95" font-size="12" font-weight="800" fill="#EEF8F7">REPO HOARDER</text>
+  <text x="306" y="111" font-size="10" fill="#50DCF0">UNLOCKED</text>
+  <text x="262" y="142" font-size="11" fill="#708DC2">15+ public repositories</text>
+  <rect x="262" y="156" width="170" height="6" rx="3" fill="#0B0A1E"/>
+  <rect x="262" y="156" width="170" height="6" rx="3" fill="#E85D9F"/>
+  <text x="432" y="111" font-size="10" fill="#708DC2" text-anchor="end">16/15</text>
+</g>
+<g class="unlock" style="animation-delay:0.50s">
+  <rect x="460" y="64" width="198" height="118" rx="8" fill="#110F2E" stroke="#E85D9F" stroke-width="2"/>
+  <circle cx="490" cy="98" r="18" fill="#0B0A1E" stroke="#E85D9F" stroke-width="2"/>
+  <text x="490" y="105" font-size="18" fill="#9BD9EF" text-anchor="middle">✦</text>
+  <text x="518" y="95" font-size="12" font-weight="800" fill="#EEF8F7">POLYGLOT</text>
+  <text x="518" y="111" font-size="10" fill="#50DCF0">UNLOCKED</text>
+  <text x="474" y="142" font-size="11" fill="#708DC2">6+ languages across repos</text>
+  <rect x="474" y="156" width="170" height="6" rx="3" fill="#0B0A1E"/>
+  <rect x="474" y="156" width="170" height="6" rx="3" fill="#E85D9F"/>
+  <text x="644" y="111" font-size="10" fill="#708DC2" text-anchor="end">8/6</text>
+</g>
+<g class="locked" style="animation-delay:0.65s">
+  <rect x="672" y="64" width="198" height="118" rx="8" fill="#110F2E" stroke="#2C2C59" stroke-width="2"/>
+  <circle cx="702" cy="98" r="18" fill="#0B0A1E" stroke="#708DC2" stroke-width="2"/>
+  <text x="702" y="105" font-size="18" fill="#708DC2" text-anchor="middle">🔒</text>
+  <text x="730" y="95" font-size="12" font-weight="800" fill="#708DC2">PULL REQUESTER</text>
+  <text x="730" y="111" font-size="10" fill="#708DC2">LOCKED</text>
+  <text x="686" y="142" font-size="11" fill="#708DC2">50+ pull requests opened</text>
+  <rect x="686" y="156" width="170" height="6" rx="3" fill="#0B0A1E"/>
+  <rect x="686" y="156" width="27" height="6" rx="3" fill="#33409D"/>
+  <text x="856" y="111" font-size="10" fill="#708DC2" text-anchor="end">8/50</text>
+</g>
+<g class="unlock" style="animation-delay:0.80s">
+  <rect x="36" y="196" width="198" height="118" rx="8" fill="#110F2E" stroke="#E85D9F" stroke-width="2"/>
+  <circle cx="66" cy="230" r="18" fill="#0B0A1E" stroke="#E85D9F" stroke-width="2"/>
+  <text x="66" y="237" font-size="18" fill="#9BD9EF" text-anchor="middle">♥</text>
+  <text x="94" y="227" font-size="12" font-weight="800" fill="#EEF8F7">CROWD FAVORITE</text>
+  <text x="94" y="243" font-size="10" fill="#50DCF0">UNLOCKED</text>
+  <text x="50" y="274" font-size="11" fill="#708DC2">50+ followers</text>
+  <rect x="50" y="288" width="170" height="6" rx="3" fill="#0B0A1E"/>
+  <rect x="50" y="288" width="170" height="6" rx="3" fill="#E85D9F"/>
+  <text x="220" y="243" font-size="10" fill="#708DC2" text-anchor="end">73/50</text>
+</g>
+<g class="locked" style="animation-delay:0.95s">
+  <rect x="248" y="196" width="198" height="118" rx="8" fill="#110F2E" stroke="#2C2C59" stroke-width="2"/>
+  <circle cx="278" cy="230" r="18" fill="#0B0A1E" stroke="#708DC2" stroke-width="2"/>
+  <text x="278" y="237" font-size="18" fill="#708DC2" text-anchor="middle">🔒</text>
+  <text x="306" y="227" font-size="12" font-weight="800" fill="#708DC2">STAR COLLECTOR</text>
+  <text x="306" y="243" font-size="10" fill="#708DC2">LOCKED</text>
+  <text x="262" y="274" font-size="11" fill="#708DC2">10+ stars on own repos</text>
+  <rect x="262" y="288" width="170" height="6" rx="3" fill="#0B0A1E"/>
+  <rect x="262" y="288" width="85" height="6" rx="3" fill="#33409D"/>
+  <text x="432" y="243" font-size="10" fill="#708DC2" text-anchor="end">5/10</text>
+</g>
+<g class="locked" style="animation-delay:1.10s">
+  <rect x="460" y="196" width="198" height="118" rx="8" fill="#110F2E" stroke="#2C2C59" stroke-width="2"/>
+  <circle cx="490" cy="230" r="18" fill="#0B0A1E" stroke="#708DC2" stroke-width="2"/>
+  <text x="490" y="237" font-size="18" fill="#708DC2" text-anchor="middle">🔒</text>
+  <text x="518" y="227" font-size="12" font-weight="800" fill="#708DC2">VETERAN</text>
+  <text x="518" y="243" font-size="10" fill="#708DC2">LOCKED</text>
+  <text x="474" y="274" font-size="11" fill="#708DC2">2 years on GitHub</text>
+  <rect x="474" y="288" width="170" height="6" rx="3" fill="#0B0A1E"/>
+  <rect x="474" y="288" width="144" height="6" rx="3" fill="#33409D"/>
+  <text x="644" y="243" font-size="10" fill="#708DC2" text-anchor="end">1.7/2</text>
+</g>
+<g class="locked" style="animation-delay:1.25s">
+  <rect x="672" y="196" width="198" height="118" rx="8" fill="#110F2E" stroke="#2C2C59" stroke-width="2"/>
+  <circle cx="702" cy="230" r="18" fill="#0B0A1E" stroke="#708DC2" stroke-width="2"/>
+  <text x="702" y="237" font-size="18" fill="#708DC2" text-anchor="middle">🔒</text>
+  <text x="730" y="227" font-size="12" font-weight="800" fill="#708DC2">CENTURION</text>
+  <text x="730" y="243" font-size="10" fill="#708DC2">LOCKED</text>
+  <text x="686" y="274" font-size="11" fill="#708DC2">100+ followers</text>
+  <rect x="686" y="288" width="170" height="6" rx="3" fill="#0B0A1E"/>
+  <rect x="686" y="288" width="124" height="6" rx="3" fill="#33409D"/>
+  <text x="856" y="243" font-size="10" fill="#708DC2" text-anchor="end">73/100</text>
+</g>
+
+
+</svg>
