@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="240" viewBox="0 0 900 240" fill="none">
+<style>
+text { font-family: 'JetBrains Mono','Fira Code',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace; }
+
+.pt { animation: rise linear infinite; }
+@keyframes rise { 0% { transform: translateY(0); opacity: 0; } 15% { opacity: .9; } 100% { transform: translateY(-120px); opacity: 0; } }
+
+.cur { animation: blink 1s steps(1) infinite; }
+@keyframes blink { 50% { opacity: 0; } }
+.led { animation: pulse 1.4s ease-in-out infinite; }
+@keyframes pulse { 50% { opacity: .15; } }
+
+.row { animation: in .4s ease-out both; }
+@keyframes in { from { opacity: 0; } to { opacity: 1; } }
+.bar { transform-box: fill-box; transform-origin: left; animation: grow .9s ease-out both; }
+@keyframes grow { from { transform: scaleX(0); } to { transform: scaleX(1); } }
+
+</style>
+
+<defs><pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="10.0" cy="10.0" r="1" fill="#D6DAEC"/></pattern><clipPath id="frame"><rect x="1" y="1" width="898" height="238" rx="10"/></clipPath></defs>
+<rect x="1" y="1" width="898" height="238" rx="10" fill="#F6F7FC" stroke="#D6DAEC" stroke-width="2"/>
+<g clip-path="url(#frame)"><rect width="900" height="240" fill="url(#dots)"/><rect x="896" y="37" width="4" height="4" fill="#A595D6" class="pt" style="animation-duration:8.5s;animation-delay:-1.7s"/>
+<rect x="821" y="186" width="3" height="3" fill="#A595D6" class="pt" style="animation-duration:10.2s;animation-delay:-2.6s"/>
+<rect x="88" y="168" width="4" height="4" fill="#AAB6E6" class="pt" style="animation-duration:10.9s;animation-delay:-0.6s"/>
+<rect x="403" y="162" width="3" height="3" fill="#AAB6E6" class="pt" style="animation-duration:11.3s;animation-delay:-4.6s"/>
+<rect x="147" y="195" width="3" height="3" fill="#5B6A96" class="pt" style="animation-duration:8.6s;animation-delay:-4.1s"/>
+<rect x="115" y="191" width="4" height="4" fill="#A595D6" class="pt" style="animation-duration:5.8s;animation-delay:-2.2s"/>
+<rect x="25" y="203" width="4" height="4" fill="#5B6A96" class="pt" style="animation-duration:12.5s;animation-delay:-4.0s"/>
+<rect x="862" y="115" width="2" height="2" fill="#AAB6E6" class="pt" style="animation-duration:10.6s;animation-delay:-4.1s"/>
+<rect x="322" y="14" width="2" height="2" fill="#AAB6E6" class="pt" style="animation-duration:10.5s;animation-delay:-3.0s"/>
+<rect x="200" y="155" width="2" height="2" fill="#5B6A96" class="pt" style="animation-duration:9.1s;animation-delay:-5.0s"/>
+<rect x="749" y="226" width="3" height="3" fill="#AAB6E6" class="pt" style="animation-duration:11.6s;animation-delay:-8.6s"/>
+<rect x="658" y="65" width="2" height="2" fill="#AAB6E6" class="pt" style="animation-duration:10.8s;animation-delay:-6.2s"/></g>
+<path d="M28 12H12V28" stroke="#5B6A96" stroke-width="2"/>
+<path d="M871 12H887V28" stroke="#5B6A96" stroke-width="2"/>
+<path d="M28 227H12V211" stroke="#5B6A96" stroke-width="2"/>
+<path d="M871 227H887V211" stroke="#5B6A96" stroke-width="2"/>
+
+<text x="40" y="48" font-size="13" fill="#5B6A96">&gt; wakatime --last-7-days</text>
+<text x="860" y="48" font-size="13" fill="#5B6A96" text-anchor="end">total <tspan fill="#D23F84" font-weight="800">2 hrs 22 mins</tspan>   daily avg <tspan fill="#1590B3" font-weight="800">35 mins</tspan></text>
+<path d="M30 70H870" stroke="#D6DAEC"/>
+<g class="row" style="animation-delay:0.30s"><text x="40" y="116" font-size="13" fill="#1B1942">Other</text><rect x="200" y="104" width="480" height="14" rx="3" fill="#FFFFFF" stroke="#D6DAEC"/><rect class="bar" x="200" y="104" width="480" height="14" rx="3" fill="#1F78A3" style="animation-delay:0.30s"/><text x="860" y="116" font-size="12" fill="#5B6A96" text-anchor="end">3 hrs 54 mins · 62%</text></g><g class="row" style="animation-delay:0.45s"><text x="40" y="146" font-size="13" fill="#1B1942">TypeScript</text><rect x="200" y="134" width="480" height="14" rx="3" fill="#FFFFFF" stroke="#D6DAEC"/><rect class="bar" x="200" y="134" width="264" height="14" rx="3" fill="#3178C6" style="animation-delay:0.45s"/><text x="860" y="146" font-size="12" fill="#5B6A96" text-anchor="end">2 hrs 8 mins · 34%</text></g><g class="row" style="animation-delay:0.60s"><text x="40" y="176" font-size="13" fill="#1B1942">JavaScript</text><rect x="200" y="164" width="480" height="14" rx="3" fill="#FFFFFF" stroke="#D6DAEC"/><rect class="bar" x="200" y="164" width="21" height="14" rx="3" fill="#F1E05A" style="animation-delay:0.60s"/><text x="860" y="176" font-size="12" fill="#5B6A96" text-anchor="end">10 mins · 3%</text></g><g class="row" style="animation-delay:0.75s"><text x="40" y="206" font-size="13" fill="#1B1942">CSS</text><rect x="200" y="194" width="480" height="14" rx="3" fill="#FFFFFF" stroke="#D6DAEC"/><rect class="bar" x="200" y="194" width="7" height="14" rx="3" fill="#663399" style="animation-delay:0.75s"/><text x="860" y="206" font-size="12" fill="#5B6A96" text-anchor="end">3 mins · 1%</text></g>
+
+
+</svg>
